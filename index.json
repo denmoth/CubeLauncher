@@ -1,0 +1,1284 @@
+{
+    "files": {
+        "aaa_particles-1.21-1.4.11-neoforge.jar": {
+            "hash": "b5a1c75405181e24c9cf30f72458ae3c153f8d77841efc3366c8c028356fcfb6",
+            "size": 5072859
+        },
+        "aces_spell_utils-1.2.7.1-1.21.1.jar": {
+            "hash": "ebd9c4891fc384eb6d232af80f5d854e9516aaff2369d4aa093dc44fb1f6bf79",
+            "size": 244529
+        },
+        "AdvancementPlaques-1.21.1-neoforge-1.6.8.jar": {
+            "hash": "a24674330b8de59a02e0ebe4dd81fcff15d90e8c1cdcc32980d73c1cab050933",
+            "size": 195730
+        },
+        "advancements_reloaded-0.6.1-neoforge-1.21.1.jar": {
+            "hash": "af3816c2c220fe0196bfca5ec08638b510a3380f166c115d8c75c4d1e5c872b6",
+            "size": 64186
+        },
+        "aeroencasedpipe-1.0.7.jar": {
+            "hash": "1791aa8ca581a0bbfaec604ca4ac1acd4cccb77345adfad5660e86aa3f11ccb4",
+            "size": 56483
+        },
+        "aeronauticscompat-1.1.3.jar": {
+            "hash": "5204e1f901f20749673e384d18f73c1222f97c3efce28ff75c8fe782a55b1226",
+            "size": 43764
+        },
+        "aeroportals-1.21.1-1.2.3.jar": {
+            "hash": "0485edb23413c85aecdfd4d8e146d4e585fc608d302a3dedd8cd20fcf25e26ea",
+            "size": 217019
+        },
+        "AeroPropBlur-1.21.1-1.0a.jar": {
+            "hash": "5efc1fd59e42f1cb86bce4bed04fc026a70cc2b5b8c9d0ffe6097475d4526ad7",
+            "size": 22812
+        },
+        "aeroworks-1.3.0.jar": {
+            "hash": "f836748d2bbad5b60fffef559418b74688621bf8e77710e6e0d5437c56ed2c78",
+            "size": 675196
+        },
+        "aero_additions-1.2.8.jar": {
+            "hash": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+            "size": 753884
+        },
+        "aero_cam_sync-1.3.5.jar": {
+            "hash": "8e1ac50d0b7c7ddefdd0b3b8c51638d506d1112c8799416028ac8792507527a9",
+            "size": 682932
+        },
+        "aether-1.21.1-1.5.9-neoforge.jar": {
+            "hash": "7782fb86bb52b6c64e64301077f75a90fe51f7eff8c65b38b7eebbf3821aad56",
+            "size": 39970166
+        },
+        "almanac-1.21.x-neoforge-1.0.2.jar": {
+            "hash": "095648186c980aa8dc5e9fdbe9bff460fb60129e112e5b5b915ba05722578a17",
+            "size": 16024
+        },
+        "amendments-1.21-2.0.5-neoforge.jar": {
+            "hash": "c1eed5c6f102b3bdd008170dd55edc64f5a7edd366955a13a9ccf790e79a3dc8",
+            "size": 1134313
+        },
+        "ApothicAttributes-1.21.1-2.9.0.jar": {
+            "hash": "132a0d85d138655e0b737085d750968e8787ad5d32c9f554e59b14570973f354",
+            "size": 311113
+        },
+        "ApothicEnchanting-1.21.1-1.5.0.jar": {
+            "hash": "48d49c914e87310d2aa4e1248d3c56a7c6b5c92991f5bc93c7866d5b22637217",
+            "size": 5354260
+        },
+        "ApothicSpawners-1.21.1-1.3.2.jar": {
+            "hash": "8b7d77c260fa65cdcc2f430cddacdbd64cf93de8785f203b1b5346cb205324b3",
+            "size": 122622
+        },
+        "appleskin-neoforge-mc1.21-3.0.7.jar": {
+            "hash": "99a2f1b22f05b1215c6c967c0cf0518a39d30e18a94ac3dac248385e38dcfe10",
+            "size": 74100
+        },
+        "Aquaculture-1.21.1-2.7.14.jar": {
+            "hash": "c468c1a30f6a7a647b3db6d8915c5e246d9bc2460e735d62522f0476c14317dd",
+            "size": 604097
+        },
+        "architectury-13.0.8-neoforge.jar": {
+            "hash": "5ec578f814e8cca87aeffa6e424032e78d9ea5ea6b603dd834c2dc13c31141ee",
+            "size": 584004
+        },
+        "artifacts-neoforge-13.0.7.jar": {
+            "hash": "8dd69e962b3461d4d286d5b1ecb27ae988c22e38ef73254da6e699180b1c3b33",
+            "size": 978772
+        },
+        "arts_and_crafts-neoforge-1.21.1-1.5.1.jar": {
+            "hash": "277f091476cc51b3086b7c4a92b2a8b09644a89d75fa5da0cea8f6cbcecc537d",
+            "size": 4964380
+        },
+        "azurelib-neo-1.21.1-3.1.11.jar": {
+            "hash": "54c3a272716344e214d00ba4c338ce153ef997fe4e70aec3d80ef92037dbd1b1",
+            "size": 877948
+        },
+        "BadOptimizations-2.3.0-1.21.1.jar": {
+            "hash": "535183889950e36485003418ffb30fd529a64f87d893c3b2ff291cfaa7d03ef3",
+            "size": 123862
+        },
+        "baguettelib-1.21.1-NeoForge-1.1.0.jar": {
+            "hash": "529381ee9ab23e3d06075296a3b978e95b13cab92390243a7f9690a91195cf5a",
+            "size": 49063
+        },
+        "balm-neoforge-1.21.1-21.0.63.jar": {
+            "hash": "cced7e33b55e77e241a967ba29f52232185c1c3e72af7b4dd255bd557bb9aee0",
+            "size": 782380
+        },
+        "BetterAnimationsCollection-v21.1.0-1.21.1-NeoForge.jar": {
+            "hash": "9f68b028245fe4aa3421ed9c60d80a76ebfc435b8470d3689aeab6a571c7f459",
+            "size": 191239
+        },
+        "betterarcheology-neoforge-1.3.2.jar": {
+            "hash": "dd6095202a6bffb0c189db35350388c875608aa2cb55e15f8fa23cb933dea323",
+            "size": 3093851
+        },
+        "bettercombat-neoforge-2.2.4+1.21.1.jar": {
+            "hash": "53895403400ab0a1dac0e7dbbe80bd70b44f41ac423e2ee86a23dccbf90499ac",
+            "size": 927604
+        },
+        "BetterThirdPerson-neoforge-1.9.0.jar": {
+            "hash": "2e74076c67a78f16d696ec9ad1e3138d6ed1418544b297dbe3f4ad9cd791d059",
+            "size": 60941
+        },
+        "BetterTridents-v21.1.0-1.21.1-NeoForge.jar": {
+            "hash": "760d97e62cfdff006fce3968d2b87ce79576b9ee97ed785d85678350d0903aae",
+            "size": 71235
+        },
+        "bigcontraptions-neoforge-1.0.jar": {
+            "hash": "7ed381abb65639833e8ddb708124c60387823cf3db95bdadc5fceb1b5c37fec8",
+            "size": 5861
+        },
+        "BiomesOPlenty-neoforge-1.21.1-21.1.0.12.jar": {
+            "hash": "c0b9c5086676549ecf1f1b687e2aacfb8279cd54e273c960ea68bff3e2841388",
+            "size": 22338171
+        },
+        "blockui-1.0.204-1.21.1-snapshot.jar": {
+            "hash": "613c66f2ebe84b41c2f9ef0c1f3680ef4d1176ad74924152ab4242e4daa7288e",
+            "size": 468062
+        },
+        "c2me-neoforge-mc1.21.1-0.3.0+alpha.0.73.jar": {
+            "hash": "e540a198e0fd2912c9c963e8e28bce3000221e719db4c023bfdd1b6893dff724",
+            "size": 4498050
+        },
+        "caelus-neoforge-7.0.1+1.21.1.jar": {
+            "hash": "432a645557f29de159d9edde2fd109f8e3b32ff30895b4fede04ee5f1a1a682f",
+            "size": 50235
+        },
+        "carryon-neoforge-1.21.1-2.2.2.11.jar": {
+            "hash": "b18c734fb574c05c78dd33c4cd4c152e55efc8aecc0b6de876cc21be3c147f7f",
+            "size": 347647
+        },
+        "CarryOnAeroCompat-1.21.1-1.1.1.jar": {
+            "hash": "7cb883e81261b309815e5256d1548a0fc0ec45df9966c118fb794ddaab7c9df0",
+            "size": 71561
+        },
+        "cataclysm_spellbooks-1.1.12-1.21.jar": {
+            "hash": "3d5d666ffe22d77f077486c7bcc83e2dbfe1c3d476544a7959cc724fab2d3ea1",
+            "size": 875510
+        },
+        "cbc_going_ballistic-0.3.0.jar": {
+            "hash": "e352fcf65e14c650e1a7ee8f693c7bc7d30c2d2e682acbfd6194c3470c4de1c4",
+            "size": 193737
+        },
+        "cc-cbc-v1.1.1-1.21.1-neoforge.jar": {
+            "hash": "0afc7fe10d31c87c0737ad1c3e443c87d3b57aab93a9628fdf51c3ee4053b535",
+            "size": 32014
+        },
+        "cc-tweaked-1.21.1-forge-1.120.0.jar": {
+            "hash": "81a903710d109d129c249c105695a96f4bad5e0acf7068920fb191ba791c14ce",
+            "size": 3126946
+        },
+        "cccbridge-mc1.21.1-v1.7.3-neoforge.jar": {
+            "hash": "e78571c5c794e0fa6499331dd1b3ae9171f2f4af1b3b6a814343c5fadca04cbd",
+            "size": 490733
+        },
+        "cccredstonelink-0.1.1.jar": {
+            "hash": "e81291a2762a80b36daf5ee2874d451df9ffd58ed83e41c9a72d654f6c33dfde",
+            "size": 41073
+        },
+        "ccgraphics-1.21.1-forge-0.2.0.jar": {
+            "hash": "bf6315356152067bc5f2e83a36e4d67953494ee9e31da1e77bbe0d1365dcdad3",
+            "size": 87712
+        },
+        "ccoptical-1.0.3.jar": {
+            "hash": "19ffbe8da4be66ddf72b37e270759d33219e9e45b099c23fed10fd906ffad7f6",
+            "size": 106026
+        },
+        "ccpowergridcompat-1.0.1.jar": {
+            "hash": "feefb1d12fc7c68bdac43b10d0d2341bf2c95cc538a7077e1b9eec440badb032",
+            "size": 144661
+        },
+        "ccredstonelinkbridge-neoforge-1.0.3.jar": {
+            "hash": "5f07df1b7e12b4cd36fe96a7b7a1aaf0531f989dd1a451220ec788470c638e41",
+            "size": 22344
+        },
+        "CCSecureBoot-1.0.2-neoforge-1.21.1.jar": {
+            "hash": "9c049d292ebc95fb702578f43fdaa33f1cc94aabd453a6444a541e142ac836ac",
+            "size": 9458425
+        },
+        "ccterminals-1.21.1-forge-0.1.0.jar": {
+            "hash": "ff34692df0458753fb2628a46849ecb5b632096591df8a5e225ee5a886f957de",
+            "size": 52540
+        },
+        "cc_deepseas-1.1.1.jar": {
+            "hash": "c4766ef57ff8a1fa3ee73bc057a089064938f3d2f9f5a5e11feb1fc6ab50d6d3",
+            "size": 17420
+        },
+        "cc_sable-neoforge-1.3.4.jar": {
+            "hash": "7504abc1666a03e25ee2b8f99c352571b84edc5f85db24fa492d7b70d77adfeb",
+            "size": 43338
+        },
+        "chat_heads-0.13.20-neoforge-1.21.jar": {
+            "hash": "ba105f86d705e2833de5f7e39df92f6fb20f144f9d49973ab722afd4c8cdedd8",
+            "size": 83369
+        },
+        "cherishedworlds-neoforge-10.1.1+1.21.1.jar": {
+            "hash": "73a352263e4d21dc4eaa9d52b31f949b896c507aec373e4218b0942fff8f73a3",
+            "size": 61728
+        },
+        "cleanswing-1.9.jar": {
+            "hash": "b86e69372a3451a09c1b5d09d69f2e20485c6d2aa62fa8a538ef77509a5f5595",
+            "size": 8449
+        },
+        "climbable_ropes-2.1.1.jar": {
+            "hash": "2094081bb1b7f9647955570f190e697dc713eb25f36a028a5a02e461c75d281e",
+            "size": 242108
+        },
+        "cloth-config-15.0.140-neoforge.jar": {
+            "hash": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+            "size": 1163890
+        },
+        "Clumps-neoforge-1.21.1-19.0.0.1.jar": {
+            "hash": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e",
+            "size": 18382
+        },
+        "collective-1.21.1-8.3.jar": {
+            "hash": "611e6a1cb42cfd69097041b46c2febccf027182c0d792559e5ba4cb353ae1318",
+            "size": 934732
+        },
+        "combat_roll-neoforge-2.0.5+1.21.1.jar": {
+            "hash": "43bf5abdb77a30285836d11a22574e4832122edb1973e7a01f3b0100d95f21d6",
+            "size": 192601
+        },
+        "compactgearbox-1.0.2.jar": {
+            "hash": "2a77dc79156aab783b12e78fbb468cc72c0194b824b77c9b2cdc9ecce441aad7",
+            "size": 164789
+        },
+        "configured-neoforge-1.21.1-2.6.0.jar": {
+            "hash": "a1c0acbb788fb2ffef113d2f065eea06c7eefc7626330fe2835e6afae0303535",
+            "size": 428760
+        },
+        "Controlling-neoforge-1.21.1-19.0.5.jar": {
+            "hash": "cc525fb6b030d9e4d33176983f278919e17b33935e2ca568929bdfa98f2b44a0",
+            "size": 77555
+        },
+        "coppersplashing_1.21.1_v1.jar": {
+            "hash": "8c57197e1b079f06106902e02ed222998735a83eae30285d6b7d2565106777ff",
+            "size": 16436
+        },
+        "create-1.21.1-6.0.10.jar": {
+            "hash": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+            "size": 19123767
+        },
+        "create-aeronautics-bundled-1.21.1-1.3.0.jar": {
+            "hash": "482c90e0e6fe72f33fe7abb079e5fda581cd660ee53c38c44448a64283e1044c",
+            "size": 33120013
+        },
+        "create-central-kitchen-2.5.0.jar": {
+            "hash": "ef581fb9e62ffda6bf5e1c6854847f5e53fe7dd43adb4c1a318426481468afec",
+            "size": 375492
+        },
+        "create-enchantment-industry-2.2.0.jar": {
+            "hash": "e80f973043f076954a1196c8e3e1c194e891a8bf03e8a697b06d91ff9a3ef992",
+            "size": 656710
+        },
+        "create-hangars-V1.0.0.jar": {
+            "hash": "f2e37c6266c90665f7e442c43f7ad386391667c3893c44cb9ac5f599357c9b3c",
+            "size": 483973
+        },
+        "create-stuff-additions1.21.1_v2.1.4a.jar": {
+            "hash": "3e93a9930e49bc3f8ae5cf5e45f5e9065860ea708365f8ed4336289295b66893",
+            "size": 1344545
+        },
+        "createaddition-1.6.0.jar": {
+            "hash": "41876c3780b70365a1848994d146a73423cc19fbe86485885795d9e7d855e7e9",
+            "size": 1661802
+        },
+        "createbetterfps-1.21.1-1.1.1.jar": {
+            "hash": "c19071cbbc141f8c2560354781f3c00213fdebc48317aab7e2d32ee8311b910e",
+            "size": 25828
+        },
+        "createbigcannons-5.11.7+mc.1.21.1.jar": {
+            "hash": "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca",
+            "size": 3771506
+        },
+        "createdeco-2.1.3.jar": {
+            "hash": "edacf1ad0bd6b9f1667d711650dc0cde604356d91caca7ca1ec428c2f9400c6e",
+            "size": 3328498
+        },
+        "createdeliveryrequired-1.0.2.jar": {
+            "hash": "bd7842396950f019c354607783588b94ac1d4e2454b64361c8d10f80305ffe39",
+            "size": 467452
+        },
+        "createdieselgenerators-1.21.1-1.3.15.jar": {
+            "hash": "56ef1d574278fc311f1ffa223dbd613077b899354a18d01ae8dca2578a4e2990",
+            "size": 3154746
+        },
+        "CreateDragonsPlus-1.11.2b.jar": {
+            "hash": "9b15e464465a639de9ef5a935ae9fd94ea545904517d1428bc784a4012e0a1e2",
+            "size": 1006723
+        },
+        "createfood-neoforge-1.21.1-2.0.0-beta-3.jar": {
+            "hash": "65797a9f480789bf2882c150095fb27512b6fa20367f40d53884d9aa834f1a1d",
+            "size": 6913049
+        },
+        "creategoggles-1.21.1-6.1.1-[NEOFORGE].jar": {
+            "hash": "f08ff14c72ff15de9b3c87200ad06115ff48c73ac21458e038d6e137e162a907",
+            "size": 180932
+        },
+        "createimmersivetacz-1.6-neoforge.jar": {
+            "hash": "605769e743bfe1fa30f29244ba52b56af8c648caa1a2f41fa78db200d701d0d0",
+            "size": 87888
+        },
+        "createnewbeg-0.1.0-1.21.1.jar": {
+            "hash": "0947ac8111791abd0b4c4654df7d39ec9df325551846b15746f3f921f74fda84",
+            "size": 889363
+        },
+        "CreateNumismatics-1.0.20+neoforge-mc1.21.1.jar": {
+            "hash": "1375ba1b50e53fd09435029b5b2d5b94779ba397cca7e01180d07b0f624e5b9b",
+            "size": 693446
+        },
+        "CreateOPlenty-NeoForge-Create+6.0.7-3.0.jar": {
+            "hash": "8106343cf01ed912ce100c3705cebd29c21d5d98d4ab248a70e905fe5d54eccb",
+            "size": 45837
+        },
+        "createthreadedtrains-neoforge-1.21.1-1.0.0.jar": {
+            "hash": "cac002b0fb77ec1dd48cf76a07dd5f2341b632788e1add768cf5c555823e4b38",
+            "size": 77249
+        },
+        "createtransmission-1.2.1+neoforge-create6-1.21.1.jar": {
+            "hash": "48b5df187c629cb9cc8abb82779ec767bcd4c045254bf5899b12357e1882afb4",
+            "size": 249368
+        },
+        "create_aeronautics_throwable_rope_connector-0.4.1.jar": {
+            "hash": "70b5f5ed213b1621cd5c61b7a0408e8c26ed074207895d2459dc730601a5922d",
+            "size": 187586
+        },
+        "create_aeronautics_toolgun-0.3.2.jar": {
+            "hash": "0f3bff105c0fe48f8d845a7c8cc2173e0f94362304f0a942ff11f9291da6dcc5",
+            "size": 1323478
+        },
+        "create_aeronautics_transmission_linkage-0.2.5.jar": {
+            "hash": "8151aeb76911b0bfc393545b3d69aca2725d036d20b729c333404cbadbe00afe",
+            "size": 666943
+        },
+        "create_aero_radar-0.1.1-1.21.1.jar": {
+            "hash": "77da138d202ed9fa95f57ee45c411f7af4b6addfa55ff5175bd379b68cd079a6",
+            "size": 160220
+        },
+        "create_aquatic_ambitions-1.21.1-2.0.4.jar": {
+            "hash": "d50180fd30dc7f034ea4ad5185d18cfa652457be1d8e7a45f0b491d0e6642d44",
+            "size": 1074131
+        },
+        "create_avionics-neoforge-1.21.1-0.5.1.jar": {
+            "hash": "0764b22558b639e675a12aee439b74f965277eac883a015c02191ce9e895cb95",
+            "size": 151025
+        },
+        "create_connected-1.3.2-mc1.21.1.jar": {
+            "hash": "90bdceac63cb0ebd5e51351e22136182b996512edef937d0635d2857b0a3f24b",
+            "size": 6779410
+        },
+        "create_copper_and_zinc-2.0.0-neoforge-1.21.1.jar": {
+            "hash": "1882e3102771ed2db4ba7f62c0b500d7a40e4d2c1823700c2fa55a75b77359f9",
+            "size": 98709
+        },
+        "create_hypertube-0.2.5-NEOFORGE.jar": {
+            "hash": "52eec0246ed6b37d7f09784a59241a3a9b329e13b76be8603f94dcbbd74119b3",
+            "size": 349714
+        },
+        "create_mobile_packages-1.21.1-0.7.6.jar": {
+            "hash": "e230eabb8c90f40c38d6527107655d9bd6fa907ce209ece7c9ed331a8362764a",
+            "size": 546326
+        },
+        "create_power_loader-2.0.5-mc1.21.1.jar": {
+            "hash": "69fb0433dcba1597e7fbc06b2731ebd441f8ed99e20d8ec798d852d6865d1bd7",
+            "size": 442369
+        },
+        "create_radar-0.4.9.4-1.21.1.jar": {
+            "hash": "4554359fee389b1c255b4cef23ac41e978b2a371cec9e952185f4ec0a90ee930",
+            "size": 2990812
+        },
+        "create_rustic_structures-1.0.1-neoforge-1.21.1.jar": {
+            "hash": "96fa8fb53efd33586436d3ac411615754a573fe1f0a6d4c11c8b922126fb8fc6",
+            "size": 758491
+        },
+        "create_simulated_thrusters-1.21.1-NeoForge-1.1.1.jar": {
+            "hash": "bcaaf4bffa8df9e776a4b786efbdc4d24ce6fa0f8a54828093357a8afe297024",
+            "size": 298484
+        },
+        "create_smart_diesel_generator-1.21.1.jar": {
+            "hash": "934eae67cf516b36965cc6a31da80cece9c88d252006eaf0443e08251d95e52c",
+            "size": 21231
+        },
+        "create_structures_overhaul-1.0.1-neoforge-1.21.1.jar": {
+            "hash": "d0ad32eabbf842a8b66273e12365ac14ea99e0100e247960c80440339b04d256",
+            "size": 1592113
+        },
+        "create_submarine-2.2.4.jar": {
+            "hash": "87a20bb20ae3c90e6838073d3a84839e251c8794f409ade8cab79f51d1de0c66",
+            "size": 1869296
+        },
+        "create_the_air_wars-4.67.jar": {
+            "hash": "231cd061e3081e8ffe62ab48f1c47fc618cdb37d1a897f6b9097709a2d45575a",
+            "size": 10538024
+        },
+        "create_wizardry-1.21.1-0.5.1-pre1.jar": {
+            "hash": "6641da4ba58be5cbc3347980ecce4de2bc914a9720ab603b5978b93ad882c207",
+            "size": 653145
+        },
+        "CreeperOverhaul-neoforge-1.21.1-4.0.6.jar": {
+            "hash": "ed83bea2826667fca80a6a8067f89fe7b97eb8b3213bbcb7f0f4e6a6898c0bc9",
+            "size": 1185088
+        },
+        "cristellib-neoforge-1.2.8.jar": {
+            "hash": "8efa2e012e9388ef37e79d2c36bacc83f0998f8615bbc87373368823c9c2e2e2",
+            "size": 431656
+        },
+        "crittersandcompanions-neoforge-1.21.1-2.3.1.jar": {
+            "hash": "539f16dca5e7b900a82bcdfc2052cebcdb4879f3bca61ab38b9eaf1ad8a978b6",
+            "size": 1321916
+        },
+        "crlib-1.0.1.jar": {
+            "hash": "c9707b035f5dd6f3ed2d73c14a47cf5d9e725d59c25aecca52bd918098634f71",
+            "size": 40150
+        },
+        "croptopia_1.21.1_NEO-FORGE-4.2.1.jar": {
+            "hash": "b1a6629ea0ebee05ca5e1ac8205e3205e2f292a8953c7614afcadf29cd06954d",
+            "size": 2194312
+        },
+        "Cucumber-1.21.1-8.0.14.jar": {
+            "hash": "9585ed0706c86c68d0fd1e28faffaf02e6d1f9f5d61739b5e5b5cfb8ddd047ec",
+            "size": 274040
+        },
+        "cupboard-1.21-2.9.jar": {
+            "hash": "0d7093deae83d223674e3bf0fc37943658f3f028e655df6f9e25209c32f41668",
+            "size": 23509
+        },
+        "curios-neoforge-9.5.1+1.21.1.jar": {
+            "hash": "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde",
+            "size": 410690
+        },
+        "darkermagic-1.3.3-1.21.1-ver.b.jar": {
+            "hash": "b8e73636dca82c849591a6d7769e7b39a1b20f75f82637656604027f5f947bcf",
+            "size": 100219
+        },
+        "deeperdarker-neoforge-1.21.1-1.3.5.jar": {
+            "hash": "47c20399153996301782644573b3f373278bc60187a238d3dbc8a2955c7ec376",
+            "size": 17886030
+        },
+        "deployer-0.1.2.jar": {
+            "hash": "a6fc332b19b38a37a67be8285e837ddd172f51f8026eacb6c4037a0eeb331b76",
+            "size": 2010014
+        },
+        "Design-n-Decor-1.21.1-2.2b.jar": {
+            "hash": "af0264e8ba44b77744d9a6173b79fcc39758c5b975fbb377d4000e85bfcd2c8f",
+            "size": 6329899
+        },
+        "dnd_aero_compat-1.0.0.jar": {
+            "hash": "316407a113b7c7f8d7f41633707a5a77902e6da5598072c347c2aca0cb237406",
+            "size": 18718
+        },
+        "domum-ornamentum-1.0.221-snapshot-main.jar": {
+            "hash": "dcbb4a9b91e88960f490c941b67db99375500063ce21200d7d6e722fb8adddec",
+            "size": 1124304
+        },
+        "doubledoors-1.21.1-7.1.jar": {
+            "hash": "819e2192fa665e6d95323d00c443c38b20777eb37be27f7e84a0d3818fa81e93",
+            "size": 74739
+        },
+        "do_a_barrel_roll-neoforge-3.7.3+1.21.jar": {
+            "hash": "e56395ebb26318c11f3a9474bba14518f17f4f2028683eb0aa9cdc7dacf124e2",
+            "size": 465787
+        },
+        "dummmmmmy-1.21-2.0.12-neoforge.jar": {
+            "hash": "4d35c6cdc7a17d6175f116ec8b31ce5ebc740e5d1412ce32cc721b042b2f5298",
+            "size": 219158
+        },
+        "DungeonCrawl-NeoForge-1.21-2.3.15.jar": {
+            "hash": "ce2244e98421c2201af2f78133d0482590532d2d1014304128f7fc974ff2742c",
+            "size": 737298
+        },
+        "dungeons-and-taverns-v4.4.4 [NeoForge].jar": {
+            "hash": "1db28e89e0cb76aebe9e40955d1866e8ac1779575d15c2a1e250ac804a762d05",
+            "size": 24859622
+        },
+        "dynamic-fps-3.9.5+minecraft-1.21.0-neoforge.jar": {
+            "hash": "269ea911c14ba63c972b85f43ff4da1c940faae4e80a496d6416a5f683d1b7c2",
+            "size": 192872
+        },
+        "dynamiccrosshair-9.8+1.21.1-neoforge.jar": {
+            "hash": "6d6db756a74fe984c6351f789dc4fbb458b3a15c2289f319dd28176312d01e21",
+            "size": 510820
+        },
+        "elytraslot-neoforge-9.0.2+1.21.1.jar": {
+            "hash": "d86adf384390c40b144a296ef4fc11b72fd81e2780b264bd9ceb7b5ab9147399",
+            "size": 65086
+        },
+        "elytratrims-neoforge-3.5.9+1.21.1.jar": {
+            "hash": "9cb3537798bb352704015abbf2cdd2db46a785ca3ce0b549beba279c687ffeff",
+            "size": 603224
+        },
+        "endermanoverhaul-neoforge-1.21.1-2.0.2.jar": {
+            "hash": "287d493bc0ac6dfe3dae92f71df6994978bbaa69a14ff3f56b56e1817c85cbfe",
+            "size": 1221011
+        },
+        "EnderZoology-v21.1.3-1.21.1-NeoForge.jar": {
+            "hash": "a01dcaf89266831d2e6272b65bb61dccf11d2f8539cc8775d2eaaa976882f710",
+            "size": 540120
+        },
+        "ends_delight-2.5.1+neoforge.1.21.1.jar": {
+            "hash": "58dbac7560ead20b5c252d03fc5fa1941ab429b277a6eb86ed576fb60c7cc41d",
+            "size": 263222
+        },
+        "entityculling-neoforge-1.10.5-mc1.21.1.jar": {
+            "hash": "2eacd2bada39bf1d1ef695736646790c619c0e6cdeaf3d7e3cfc9139d26fae02",
+            "size": 1585287
+        },
+        "EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar": {
+            "hash": "875647ca276c2cfc9418ee2d62398c61380eac8d79ab0e555aefa09ac3b07d18",
+            "size": 746263
+        },
+        "Essential_1-3-9_neoforge_1-21-1.jar": {
+            "hash": "c01e3c642a120c54e1e2177dc97558f0ac0c023e42bac73cc9912647d4028520",
+            "size": 53811978
+        },
+        "eternalstarlight-0.8.1+1.21.1+neoforge.jar": {
+            "hash": "acb8fa7a69c4f7d4f1dfa3fba1dbdc96976478ea80b2f9025e43f0c4ee1ceb19",
+            "size": 57350115
+        },
+        "Explorify v1.6.2 f10-48.jar": {
+            "hash": "8280dd4b3fa9a25a34dd663c3e0dc6342ba792ae31ab97d75c3c20e44bcc2df5",
+            "size": 974818
+        },
+        "exposure-neoforge-1.21.1-1.9.18.jar": {
+            "hash": "674c537a99f69b2bae53521c95dae59bc5f4eb2eb15418eec0ecbaf36b53d888",
+            "size": 2192415
+        },
+        "exposure_polaroid-neoforge-1.21.1-1.1.5.jar": {
+            "hash": "6585f7c8764d798ec05a5dce09dec6cd6b9a8367b4529169de98d42b5190dcea",
+            "size": 361361
+        },
+        "extra_gauges-2.1.2.jar": {
+            "hash": "590a00b64d6aa4d347e848fdcc4824740987695ac899754d57036d62bee5bd2d",
+            "size": 1055930
+        },
+        "FarmersDelight-1.21.1-1.3.2.jar": {
+            "hash": "8ff438d62e1fce61542945faae45975d823e04bd6e73a07a121ea05ce2f03de7",
+            "size": 3163042
+        },
+        "FarmersStructures-1.0.1-1.21.1_neoforge.jar": {
+            "hash": "ad65c8036923338e15be783878d00b3c472911f67fdfc2526a66584af3d7e2cb",
+            "size": 443344
+        },
+        "FastItemFrames-v21.1.6-1.21.1-NeoForge.jar": {
+            "hash": "e831a12ca075450295aa26c8862d641498f8031af10674d60a791d2f27be17be",
+            "size": 98320
+        },
+        "ferritecore-7.0.2-neoforge.jar": {
+            "hash": "235e2081dfe050d7642b0d432a786668f079168505ba5d6bf0ec70c962a36539",
+            "size": 118911
+        },
+        "formations-1.0.4-neoforge-mc1.21.jar": {
+            "hash": "2d9b50575fdf42e59d5dacda23ce5d01fc5cb19db02a1278329e3ad40893848e",
+            "size": 287525
+        },
+        "formationsnether-1.0.5-mc1.21+.jar": {
+            "hash": "5a2072de5d94ebf6230803c73af2f2de7374263efc068ce50e8fb6fc93336505",
+            "size": 942046
+        },
+        "framework-neoforge-1.21.1-0.9.6.jar": {
+            "hash": "9178e6613cd41efaa3b50e3d2e0b25e1efde5beb4e23aeb23f0b88d778d52fd7",
+            "size": 312915
+        },
+        "ftb-library-neoforge-2101.1.19.jar": {
+            "hash": "0cfd7e6fc099d8ee6263fc7c4ab659684526a85878a379058ada90b4dd3afadd",
+            "size": 894236
+        },
+        "ftb-teams-neoforge-2101.1.4.jar": {
+            "hash": "f1a3efab1b1fa19f08fb9f9d614ca3665649e43a9eb8072b3cc5223e945c1ca1",
+            "size": 266167
+        },
+        "fzzy_config-0.7.2+1.21+neoforge.jar": {
+            "hash": "82bccb294529dba0fdb50faa3499fa98a584cda1abcae0bfde7589fc4fbe9941",
+            "size": 2261392
+        },
+        "geckolib-neoforge-1.21.1-4.7.7.jar": {
+            "hash": "76e064429eaef69c5cc2e9a6b7d15fb44d513370bbf03b39c864277c68ac8629",
+            "size": 593507
+        },
+        "Glaidens-Vista-improvements-1.0.6.jar": {
+            "hash": "aedf5ae6a6fb3cb6edb3ea1bd0ca3d7d1f9e7e367ec6d69b3aced3ae3ed4f777",
+            "size": 91935
+        },
+        "GlitchCore-neoforge-1.21.1-2.1.0.0.jar": {
+            "hash": "9362e2faacc6c864a91c5d0f452305fe7a496aa6c91131af63d021f1baa773a7",
+            "size": 90918
+        },
+        "gml-6.0.2.jar": {
+            "hash": "c508464433fc7739c1aa6a7208c5dbf2c02038fe9813f98187b3fb10e457d2bd",
+            "size": 10981280
+        },
+        "goblintraders-neoforge-1.21.1-1.11.2.jar": {
+            "hash": "523aebc80baab377072fe26c5ff9d1c3649764f185131e7849acd99833d406dd",
+            "size": 462245
+        },
+        "gravestone-neoforge-1.21.1-1.0.33.jar": {
+            "hash": "4d3d9d94d1a644374e565e83fd456038a0b048b646c98ff1722ab05fcbf78b3c",
+            "size": 318647
+        },
+        "gravestonecurioscompat-1.21.1-NeoForge-3.0.1.jar": {
+            "hash": "0f080a4220b09937199293d318b58161bba042f3758fd732875f6a88a13b3662",
+            "size": 14841
+        },
+        "guardvillagers-2.3.2-1.21.1.jar": {
+            "hash": "a186ba2e2c2f3215caeee0690cc35b5cc45bae3be54a4d2e631f2cd5028f225a",
+            "size": 270102
+        },
+        "handcrafted-neoforge-1.21.1-4.0.3.jar": {
+            "hash": "6f2a776fb28ed07d370899814e5e711fbeebe31396097d78a3b550439b364948",
+            "size": 7132842
+        },
+        "hardcorerevival-neoforge-1.21.1-21.1.8.jar": {
+            "hash": "9d58cee5634793f95b625bd5490896b462c149a892c0812dfac6861278b73bc7",
+            "size": 236861
+        },
+        "hazentouvelib-1.0.8.jar": {
+            "hash": "e1bcf4c3173fcccafc07109cfe4062b8fb6d899cc7041aaec6592d8b9f4f5cae",
+            "size": 313380
+        },
+        "hexerei-0.5.0.3.jar": {
+            "hash": "743e80cb0526fa5fffdb660c5c3230df47d664fb268e48ca888771c4cf594240",
+            "size": 10428010
+        },
+        "Highlighter-1.21-neoforge-1.1.11.jar": {
+            "hash": "cc9480a383a8f9bcf2c6c3bfc913aa7e3b1b9ad1062c5180c4d0d281000c9f8b",
+            "size": 30417
+        },
+        "HopoBetterRuinedPortals-[1.21.1-1.21.3]-1.4.4b.jar": {
+            "hash": "c1e68c98ea538167ca7d4ac530c254e9d5dd400bee408b0d72574b3c7f29e14b",
+            "size": 460577
+        },
+        "horsescanswim-1.1.0.jar": {
+            "hash": "c617edc7afae10aee495ea8557b1bfeac7fc18cdaa265f45e5c4eb6a21d04b8a",
+            "size": 5049
+        },
+        "hudglassescc-0.1.3-beta.jar": {
+            "hash": "77df0378a1a377094575c4dad88d63a5a1658de3e2a83cc5d447ef7cf8c3cf8f",
+            "size": 144145
+        },
+        "iceandfire-2.1-beta.1.jar": {
+            "hash": "61c651f791323d4d7efd09d9ef79df1034cc46ab5a6736e503a7f9a7cbbd3e20",
+            "size": 16835499
+        },
+        "iceandfirexbettercombat-1.21.1.jar": {
+            "hash": "50183b42a7116f73a7b6486c80c2cd4ad8f584ea1569aef079b0e16bd6dbc4e3",
+            "size": 3827
+        },
+        "Iceberg-1.21.1-neoforge-1.3.2.jar": {
+            "hash": "0d620c975619b04110b94a73d5b42d252563ff59c1eae9d21ab2ee7e38460a3c",
+            "size": 213853
+        },
+        "IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar": {
+            "hash": "5adfdd0df0c5dbe81e4458da50442b58863f9db9f22abc182f81e487eef0e6db",
+            "size": 2361701
+        },
+        "ImmediatelyFast-NeoForge-1.6.6+1.21.1.jar": {
+            "hash": "1266c606b5ab0135040b9fd8495a2c7398e4dcbf63c40d7836bde5768ceb2544",
+            "size": 254117
+        },
+        "immersivearmorhud-neoforge-1.0.1-1.21.1.jar": {
+            "hash": "f8bd0b562ae39336cb21df600f2ccf3d7be55fccd1740575175539c998cd19ac",
+            "size": 400090
+        },
+        "ImmersiveUI-NEOFORGE-0.3.3+1.21.1.jar": {
+            "hash": "6b914e305f27962a91d49a659b77eb65f47acee9d79930801b4fc1d3e474c8a4",
+            "size": 217081
+        },
+        "immersive_aircraft-1.3.3+1.21.1-neoforge.jar": {
+            "hash": "fb993573f1085db893eff0eed68e3548c626c10ec8247d89c16d30e02c0c8c32",
+            "size": 2398245
+        },
+        "immersive_melodies-neoforge-0.6.2+1.21.1.jar": {
+            "hash": "80843f8b76f22a44726448f3c03d0f337c0b28703bff726430445e64359467ff",
+            "size": 5520152
+        },
+        "improved-village-placement-1.1.1.jar": {
+            "hash": "647307100ece332dc264b84cdc61d886f5c23f313352ce54a62a9a98c9a6ac4a",
+            "size": 34172
+        },
+        "InvMove-0.9.3+1.21.1-NeoForge.jar": {
+            "hash": "e84329e06d40346a88b3eda5985500ded34efad2ad30c43f1dd3a486eff58d1b",
+            "size": 87005
+        },
+        "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar": {
+            "hash": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+            "size": 2540723
+        },
+        "ironssablecompat-1.0.5.jar": {
+            "hash": "f753b5a729960055b68d634fb80febe04ddd2123d7ed6c0b09bdc3b0e5b5e4ef",
+            "size": 65051
+        },
+        "irons_lib-1.21.1-2.1.0.jar": {
+            "hash": "3d0ad1003d6edeaad2500b9922267b4192d2c603cdd846fda339b168f4deff72",
+            "size": 406284
+        },
+        "irons_spellbooks-1.21.1-3.16.2.jar": {
+            "hash": "82b650aff7636c8fa88da0e4cfea008c229bb62843274678ee932f6b4ec74430",
+            "size": 13874139
+        },
+        "ItemBorders-1.21-neoforge-1.2.5.jar": {
+            "hash": "6ad3a4f3ea1c56fb8600db9cbdbe2de9c50b217f9981de134b44aab216da83b9",
+            "size": 23511
+        },
+        "Jade-1.21.1-NeoForge-15.10.3.jar": {
+            "hash": "7087a9672a208071e774571423793d499a56adc8dd09fabe36f8652a3bb9c418",
+            "size": 725736
+        },
+        "jamlib-neoforge-1.3.5+1.21.1.jar": {
+            "hash": "3f9653e6e771cd70a73c7e706f87ed80a797baa6a17c6e7698fd2d4d15e404b4",
+            "size": 188341
+        },
+        "jei-1.21.1-neoforge-19.39.0.370.jar": {
+            "hash": "cb908be918ce678f486f78768792f78269919d38fead59e34eb9acc79f7b39ff",
+            "size": 1635412
+        },
+        "jinxedlib-neoforge-1.21.1-1.0.4.jar": {
+            "hash": "6c49a583e23c50cae21cd3530c96329c7b3c0c180f8aaa7047e0b5770cc70630",
+            "size": 69628
+        },
+        "jupiter-2.3.7-1.21.1-neoforge.jar": {
+            "hash": "95af332af250f97fe2d9d288fe6b2057c266673a388348bf33756b0b693ace15",
+            "size": 278988
+        },
+        "JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar": {
+            "hash": "b34d6bb434d507874a6ebe49d40169c26f7cad8f51c9ffea615eedb153746696",
+            "size": 24879
+        },
+        "JustEnoughResources-NeoForge-1.21.1-1.6.0.17.jar": {
+            "hash": "7a47d69b5530704690d5a5f0726cd74a2d6c57df17dd4a8589c4ab5212f91460",
+            "size": 292088
+        },
+        "knightlib-neoforge-1.21-1.2.0.jar": {
+            "hash": "6c3d8da5084621cba960e688723f32ed386b3b7950319cbce95cfb66d66e8e05",
+            "size": 158818
+        },
+        "knightquest-neoforge-1.21-1.8.7.jar": {
+            "hash": "9b789b67cbfa9b7f7ad99307844c9a70d22e49b250460542786513ac6d07a04b",
+            "size": 3620700
+        },
+        "konkrete_neoforge_1.9.9_MC_1.21.jar": {
+            "hash": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd",
+            "size": 618842
+        },
+        "kotlinforforge-5.9.0-all.jar": {
+            "hash": "0776d24462b9648614d3a3a62adfcd3e8fdd297ab0f3349c14a0f1ba39cfbf55",
+            "size": 6451817
+        },
+        "Ksyxis-1.3.4.jar": {
+            "hash": "7457f96dc1ef9f9c78307dba345e01ab8b8a0518a39fbb71d96e30abba888f0b",
+            "size": 29869
+        },
+        "kubejs-create-neoforge-2101.3.1-build.18.jar": {
+            "hash": "60fab77c339e5757a97a9a1e2d4019ed2a610bd46583d4353c9a13596e01e614",
+            "size": 38630
+        },
+        "kubejs-neoforge-2101.7.2-build.368.jar": {
+            "hash": "28867299e7a9f02cfd74e34745fdbbb073fe4887fddbc98fd6c1ed2e87b01482",
+            "size": 2281720
+        },
+        "lambdynamiclights-3.1.4-neo-0+1.21.1.jar": {
+            "hash": "3b4c08218c4fcbfa5af29d224829f282eeeb13ee1272ce0ece9c7897a42fe1be",
+            "size": 440704
+        },
+        "ldlib2-neoforge-1.21.1-2.2.29-all.jar": {
+            "hash": "7effd5bd06a77f0c34013857f9fe81cf20f09f1c4f7b6e28315ef444828fc9a7",
+            "size": 6569028
+        },
+        "LegendaryTooltips-1.21.1-neoforge-1.5.5.jar": {
+            "hash": "8ba2bc2cb894e48d8e7520d41c72ef7f429659c3ee58b029f4899c760b958493",
+            "size": 81808
+        },
+        "lendersdelight-1.21.1-1.0.10b.jar": {
+            "hash": "ddbc62c912d84205e09d9107ac3dd0c0e460fd554a965beebb2df26c55d6e43f",
+            "size": 194532
+        },
+        "letmedespawn-1.21.x-neoforge-1.5.0.jar": {
+            "hash": "074ffdbe34bf97b7d15fa4db7cfff547578a9c2f547479128a43d184c4ca642a",
+            "size": 14911
+        },
+        "letsdo-beachparty-neoforge-2.1.4.jar": {
+            "hash": "3a283e16bb6b7465a3863cfc4262797293de8d32d8bac85b5553e2d7f62781b4",
+            "size": 7759926
+        },
+        "letsdo-brewery-neoforge-2.1.9.jar": {
+            "hash": "7abbc2bb43fa319d4893e84b145b2cc803e6e61f5e6f0c37ec4611567a07ed66",
+            "size": 1656054
+        },
+        "letsdo-farm_and_charm-neoforge-1.1.22.jar": {
+            "hash": "2fe62301c96883689bee28a7eac4b05ea026990c26b51d06a124a4bd3a1b5293",
+            "size": 2580595
+        },
+        "letsdo-meadow-neoforge-1.4.8.jar": {
+            "hash": "f5d4a870b46f2952b7a04dad663cc4bdf8faad75e8951ba1551e85fd72d14402",
+            "size": 2165946
+        },
+        "letsdo-vinery-neoforge-1.5.3.jar": {
+            "hash": "d0348d1bbf15cd7f8ec5821457887240150d073fb5f612bc70f9517515225d10",
+            "size": 2001616
+        },
+        "lionfishapi-2.6.jar": {
+            "hash": "7e56b7f00e8351bba0a513dd9bcf59d82a0ccde82f1f0fe4ce378ccaad10025f",
+            "size": 92312
+        },
+        "lithostitched-1.5.0+beta3-neoforge-1.21.1.jar": {
+            "hash": "c2af511c0a4d88243b1c7d3f1735c1b95b76085979ad731cc227f8ecc7b50a0c",
+            "size": 494469
+        },
+        "lithostitched-1.7.13-neoforge-21.1.jar": {
+            "hash": "a90b1d485b138328ceaa156b7897b0829eb1ee1522b997870a53129ae65e5512",
+            "size": 852541
+        },
+        "lodestone-1.21.1-1.7.1.jar": {
+            "hash": "ba2f11d7c5fea9cfb15966dfadc07030e61863b7db5b2284b559d608a1eb7fb4",
+            "size": 675765
+        },
+        "lootintegrations-1.21.1-4.7.jar": {
+            "hash": "1de9e6352f643f2850dce3e6b7aa8274902798a2243ea9e494fe13aabaa90d2c",
+            "size": 36966
+        },
+        "lootintegrations_iceandfire-1.1.jar": {
+            "hash": "7bffbc32e41493f87df7f83c8c988b06d4fa12c2f2d471d1cde19d8462993d98",
+            "size": 4722
+        },
+        "lootjs-neoforge-1.21.1-3.7.0.jar": {
+            "hash": "d168fd80f45e5f23dced8a54fdee87347a4c7fc6ccd9c76d30ae4d067ba9c60a",
+            "size": 247689
+        },
+        "lootr-neoforge-1.21-1.10.35.91.jar": {
+            "hash": "4fb74cdba009f013ed0345ba460b5ca798d1eb2dd3eb297c8043c765875b7352",
+            "size": 560194
+        },
+        "L_Ender's Cataclysm 1.21.1-3.32.jar": {
+            "hash": "679c8687281cdac01e80de1672f27db1baf6ad5c68c74d752806b9d5ce246ac3",
+            "size": 73362730
+        },
+        "malum-1.21.1-1.7.3.1.jar": {
+            "hash": "86925c24424c3ff1f51631fd0bb17b6f5c030ba92fc6940e4c5e73994daef3eb",
+            "size": 30769743
+        },
+        "mcw-trapdoors-1.1.4-mc1.21.1neoforge.jar": {
+            "hash": "2570a3e414a231ca89eb0262d2f4eca9a05ad6a77a915b1e37d5477d743ae4a4",
+            "size": 564985
+        },
+        "melody_neoforge_1.0.10_MC_1.21.jar": {
+            "hash": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871",
+            "size": 36096
+        },
+        "midnightlib-1.7.5-neoforge+1.21.1.jar": {
+            "hash": "13a7f044f39107231ff0537ba5d803e808bc80227958a18a50dd7f224b7d451b",
+            "size": 67078
+        },
+        "minecolonies-1.1.1101-1.21.1-snapshot.jar": {
+            "hash": "6d34a271c49c823ef348d01603e69ac74708f6aade3a16a2fac5c0c303c7fc50",
+            "size": 72043992
+        },
+        "minecraft-cursor-neoforge-3.10.0+1.21.1.jar": {
+            "hash": "bd693c979df905b906ee0cf5fed11ce6f51068bcdd1e2989281ba56be9d72e57",
+            "size": 270548
+        },
+        "modernfix-neoforge-5.24.3+mc1.21.1.jar": {
+            "hash": "0f1f987cdb9f1896217d45d91a9eaa20ee4c0054c41602624b54d81513a8cc22",
+            "size": 558771
+        },
+        "modonomicon-1.21.1-neoforge-1.120.4.jar": {
+            "hash": "35d055e524c3491126ebe874984e8d77cb18460de4479d03a36d9f00404cc726",
+            "size": 2399838
+        },
+        "monsterspellbooks-0.0.15.jar": {
+            "hash": "38274f71a0ae2cf811989e78071427ca0e7865d637b42c1d575f1912693b8793",
+            "size": 3715734
+        },
+        "moonlight-neoforge-1.21.1-3.1.2.jar": {
+            "hash": "b7bde1aba44206c93dc5bfd8ce951b6e67b0a4bced7ecf2e74b9a68f74a08e31",
+            "size": 2055371
+        },
+        "MouseTweaks-neoforge-mc1.21-2.26.1.jar": {
+            "hash": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
+            "size": 73938
+        },
+        "mowziesmobs-1.21.1-1.7.5.jar": {
+            "hash": "2b149d01e883f119104e6a65e0c387040990f351ba9361a0f14ba6643483b14e",
+            "size": 35260457
+        },
+        "NaturesCompass-1.21.1-3.0.3-neoforge.jar": {
+            "hash": "6dd24f37f5d69a6f9803c00b7722f9f103647131c29415511fa01c6feced0848",
+            "size": 216873
+        },
+        "netherportalfix-neoforge-1.21.1-21.1.1.jar": {
+            "hash": "c1077de0c7f1ff5289d1852e0674d9c477247d4318c9809b21c60e56a31ae31a",
+            "size": 211972
+        },
+        "noisium-neoforge-2.3.0+mc1.21-1.21.1.jar": {
+            "hash": "e95209d593bc00d7c5de94f746ffd1dfbfa70ac8fbe938393ef930d00416109c",
+            "size": 60296
+        },
+        "occultism-1.21.1-neoforge-1.224.0.jar": {
+            "hash": "6a642164262aafefba174d0fee82db4fa379eb7a3899eeff0da9b8ea98c6f379",
+            "size": 6951374
+        },
+        "oceansdelight-neoforge-1.0.3-1.21.jar": {
+            "hash": "3c8369ee78abcf7c51096ba901081b40ddee715e47c312674c48b1bdb969055c",
+            "size": 108785
+        },
+        "OctoLib-NEOFORGE-0.6.0.4+1.21.jar": {
+            "hash": "0cf8725caedacb6aebca9e1902463169f039dc9f2f98a8a08dda5dae82d67168",
+            "size": 507443
+        },
+        "owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar": {
+            "hash": "de6ed336bd80154b7241a7b3276694befc1c94550add8bcdfe7f82e5172fd13d",
+            "size": 1221583
+        },
+        "particle_core-0.2.6+1.21+neoforge.jar": {
+            "hash": "15a8b462016414e0ed1650e7a6ed21997e32b07e1aa824f07a4a9073fd2b9302",
+            "size": 95443
+        },
+        "particle_effects-1.21.1-NeoForge-1.0.1.jar": {
+            "hash": "541f3b3fc1fd183b6ad537a5e17bd761401a21b655a06ede1ac4a20da242f14b",
+            "size": 256303
+        },
+        "Perception-NEOFORGE-0.1.6+1.21.1.jar": {
+            "hash": "06b0f18623e72f2584bc11a27c80fae28a64dbe3dd82a08aff74d0ce888643f1",
+            "size": 68739
+        },
+        "phantasm-1.0.3.jar": {
+            "hash": "5dde51a089aea1c875bb6a24ab2af4d75879097166612e6cf81ed8cfe13eebe2",
+            "size": 6946958
+        },
+        "PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar": {
+            "hash": "b49535698de9c7b5a879c8ec99175771d87d5261d5cc4c6152ba1fa51fc5676a",
+            "size": 97094
+        },
+        "Placebo-1.21.1-9.9.1.jar": {
+            "hash": "42c90bc43800558b9322bd60faa9011d6694e66a87b7e6b3b9f51fa735b527ea",
+            "size": 324056
+        },
+        "player-animation-lib-forge-2.0.4+1.21.1.jar": {
+            "hash": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92",
+            "size": 203149
+        },
+        "polymorph-neoforge-1.1.0+1.21.1.jar": {
+            "hash": "bec8118978adeb052de9c4eaf9a595830621d82515a764f32f9c8a4dd52ab94b",
+            "size": 174972
+        },
+        "ponderjs-neoforge-1.21.1-2.4.0.jar": {
+            "hash": "d9139c619cb0fa0a0a3058001c4ca993ecdf955c9aa8a81640bc24702b443466",
+            "size": 1571893
+        },
+        "powergrid-mc1.21.1-0.5.5.1.jar": {
+            "hash": "e1570e7691b0d1d7495342581a769ddb765d538c63047e96159e0c6dec9a8d69",
+            "size": 6252168
+        },
+        "Prism-1.21.1-neoforge-1.0.11.jar": {
+            "hash": "b6a1e585416c48d7d9fa53fc12c67122ad1f3a6965202b51d4e2c643ffca61c2",
+            "size": 62031
+        },
+        "PuzzlesLib-v21.1.38-1.21.1-NeoForge.jar": {
+            "hash": "f9af300d28c87c3aff30f215be67ffb96b966a659293b7d8162b280acfad64cd",
+            "size": 1080651
+        },
+        "relics-1.21.1-0.10.7.6.jar": {
+            "hash": "52f10efd38e7660662f60f0fb80ab304805c98069f144fe01b3c78ce35e21c54",
+            "size": 2752737
+        },
+        "reliquified_lenders_cataclysm-1.21.1-0.1.1.jar": {
+            "hash": "092abc16788a6ebc324ce923098285b1b0a704700c359fdf2d733e6f33535700",
+            "size": 376851
+        },
+        "reliquified_twilight_forest-1.21.1-0.5.2.jar": {
+            "hash": "7791c9a68eb37728c49c39126e4bdba058a8703f97da219064ef91fe163aca18",
+            "size": 769954
+        },
+        "resourcefulconfig-neoforge-1.21-3.0.11.jar": {
+            "hash": "25b4f3502d25c535004acd4a9420272fff01d2f1e2df352239fec93fdab005d4",
+            "size": 341009
+        },
+        "resourcefullib-neoforge-1.21-3.0.12.jar": {
+            "hash": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261",
+            "size": 484332
+        },
+        "ResourcePackOverrides-v21.1.0-1.21.1-NeoForge.jar": {
+            "hash": "5aab7282d287a7de64d6be4e20f4c3b9c577add436ac89fd643b6ce9b4445738",
+            "size": 83035
+        },
+        "Resourcify (1.21.1-neoforge)-1.7.4.jar": {
+            "hash": "da166f021e1d3a30735ddee58e066891a272d39bed005507f9c99f2b089b193f",
+            "size": 2544855
+        },
+        "responsiveshields-2.4-neoforge-mc1.21.x.jar": {
+            "hash": "529ab63a93b31734b80166e73c10f5a356defb660a5cc985caaf499b17c0145e",
+            "size": 64831
+        },
+        "rhino-2101.2.8-build.91.jar": {
+            "hash": "1d53d962aa4dac54bcbb4f998c1845980cf194318f1d6b1580ea6ac15cce5ef3",
+            "size": 980936
+        },
+        "Ribbits-1.21.1-NeoForge-4.1.2.jar": {
+            "hash": "7bf3ec9d7d5f548e415fbdbb378df2636bbe89a763e30858bc05ebf9c4766d80",
+            "size": 2209487
+        },
+        "rightclickharvest-neoforge-4.5.3+1.21.1.jar": {
+            "hash": "5da01780cb3cb1bca05ede20784ea0567243181a49f55d0f0c74d17779716b4f",
+            "size": 287371
+        },
+        "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar": {
+            "hash": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24",
+            "size": 76369
+        },
+        "roostbop-modrinth-1.0.0.jar": {
+            "hash": "19b3c5546882b01685f08df1a3ec710349a4e4b995e42ec612a590ecf72f9a29",
+            "size": 31651
+        },
+        "roostterralith-modrinth-1.0.0.jar": {
+            "hash": "04ae58ee9799a3f577129ca99e2ef315ceab464ca6712857c683d3bb8b8ef2ef",
+            "size": 26825
+        },
+        "roostultimate_1.21.1-4.2.3b.jar": {
+            "hash": "9db07765bc978da58b56c0f8c2db51b24ddd4073a70f83a04b64616ac14bf38e",
+            "size": 1913017
+        },
+        "sable-neoforge-1.21.1-2.0.3.jar": {
+            "hash": "da6c3b66238586603d1dcaa2afb012d36815fbce0a2d5938fbb2936701d42279",
+            "size": 12889000
+        },
+        "SableStuffAdditionsCompat v1.0.3-1.21.1.jar": {
+            "hash": "4fbe277b75c5094a85cad86fde1e93f719b24876e3ecd62f614fe882d3223bf1",
+            "size": 30346
+        },
+        "saturn-mc1.21.1-0.1.5.jar": {
+            "hash": "f49f4b51faeb4e9eb7568723fa259c0da1c3460f8019597f04a54c2137b76c32",
+            "size": 84147
+        },
+        "Searchables-neoforge-1.21.1-1.0.2.jar": {
+            "hash": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
+            "size": 77326
+        },
+        "SereneSeasons-neoforge-1.21.1-10.1.0.3.jar": {
+            "hash": "86d89fce593f868cb6b542943c0f82850ca56970fe0327e401966d8d0420861d",
+            "size": 159205
+        },
+        "shulkerboxtooltip-neoforge-5.1.6+1.21.1.jar": {
+            "hash": "a15d3739610c65756ebc0802eb24490637b5494359c5ebe02fa5803d7fbb0d59",
+            "size": 379983
+        },
+        "simplymore-forge-1.2.0.jar": {
+            "hash": "0f5fad932222d8d9d3e2314246de319059531608cd887c22d3284df69dccb0bd",
+            "size": 1590236
+        },
+        "simplyswords-neoforge-1.61.3-1.21.1.jar": {
+            "hash": "885bf6040e4a71b049393cfb8ae17ad5b6abb3a6e85871ede284106484ee90bd",
+            "size": 12515567
+        },
+        "skeletonhorsespawn-1.21.1-4.1.jar": {
+            "hash": "77ae389f760773ca9a9f4c371808234b4d2344b5c3c9c30c09373c5bd9d21b17",
+            "size": 44170
+        },
+        "SkniroNetherAndEndOres-1.1.0-1.21.1-NeoForge.jar": {
+            "hash": "282adf14bb67479ba5d21c4747dfc14b1b145d351d533d6814d678c4a82f0091",
+            "size": 95971
+        },
+        "sliceanddice-neoforge-4.3.2.jar": {
+            "hash": "334afd3a0d543674823032eb710189d29b6ffb74bc35e27c569c75e6c7ca07e0",
+            "size": 1353585
+        },
+        "smallcolonies 1.21.1 v1.4.jar": {
+            "hash": "10d9cabd7ba1331e7e4f8cda2de1727be63e914a8a7451172b923e3fbbdf52c7",
+            "size": 1726972
+        },
+        "smallships-neoforge-1.21.1-2.0.0-b2.1.jar": {
+            "hash": "423d81eaeccf32088ed0b42a3a1c0976695fa5ab99c2b6b1d4c5706537fcbf62",
+            "size": 1914804
+        },
+        "SmartBrainLib-neoforge-1.21.1-1.16.11.jar": {
+            "hash": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b",
+            "size": 391053
+        },
+        "sodium-extra-neoforge-0.9.3+mc1.21.1.jar": {
+            "hash": "fa553bce38bad6fdd478841a270a79a31dc05f87d7892b1cf839850602ac9186",
+            "size": 465013
+        },
+        "sodium-neoforge-0.8.12+mc1.21.1.jar": {
+            "hash": "2f9e69ec9521e657100ef83b3bdf3f18dba6078d57f9853722d7643a577b2266",
+            "size": 1291418
+        },
+        "sophisticatedbackpacks-1.21.1-3.24.21.1314.jar": {
+            "hash": "5dc2ab81d372221a2246a5b65bab8da26a3a7f21d66287cebdaaaebea151319b",
+            "size": 937622
+        },
+        "sophisticatedcore-1.21.1-1.3.67.1105.jar": {
+            "hash": "301e9328cc71d52dbaa43aea5fef24ae379ccf1a92819a7cde265c5deb72ff20",
+            "size": 1389468
+        },
+        "sophisticatedstorage-1.21.1-1.5.0.1243.jar": {
+            "hash": "6282dbe5f79c2183d7adb6b1efa6f0e1aa5b0e26e4c970222a34dc5bb1b5965d",
+            "size": 1643070
+        },
+        "spark-1.10.124-neoforge.jar": {
+            "hash": "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db",
+            "size": 3642581
+        },
+        "stardew_fishing-3.2-1.21.1.jar": {
+            "hash": "f2118137f32a2a2276522d296ba213ce3d42ffd1cb2d91d2bdc75a269d624750",
+            "size": 664609
+        },
+        "stars_aligned-1.0.0.jar": {
+            "hash": "f8f7d4a2ee0de896abd5a459a28b46030710bd6e9ed3f7b97793815e35d6dbb8",
+            "size": 114676
+        },
+        "StrawStatues-v21.1.0-1.21.1-NeoForge.jar": {
+            "hash": "46b10676fa5cf3d472119e38537a912e656832fd784f9343f853fc1b571d3f2e",
+            "size": 313043
+        },
+        "structurize-1.0.787-1.21.1-snapshot.jar": {
+            "hash": "c7dd26d8f89b8549fe11902809d0edace4d0d80bdde427ce8ec2d0ef5a85ef41",
+            "size": 1014544
+        },
+        "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar": {
+            "hash": "d2ba7b839a2268e4e223457e813d11aa2476c3bf708a7bba691d8fc851778a4b",
+            "size": 207514
+        },
+        "supplementaries-neoforge-1.21.1-3.8.3.jar": {
+            "hash": "b248ee5d0dc488a5494abe6db7444f6962fa6ee318df0df546b5d473bdfae70d",
+            "size": 13452384
+        },
+        "tacz-neoforge-1.21.1-1.1.8-hotfix-r5.jar": {
+            "hash": "414ecf988a9a6d32c3f6c24ad094e9d885467c4dfae0d9c1ea917eb11283aaa9",
+            "size": 57241995
+        },
+        "tacz_aero_compat-1.8.0.jar": {
+            "hash": "eeaf541cea48a983939e80ccf0953262abcd1e71c839d1914184f768b0901f17",
+            "size": 263901
+        },
+        "talking-heads-1.1.3+1.21.1+neoforge.jar": {
+            "hash": "6e0edace8fa275602e2335feeaac3f7fc8f31a86eee3c72a4394732d485e2052",
+            "size": 284958
+        },
+        "TerraBlender-neoforge-1.21.1-4.1.0.8.jar": {
+            "hash": "edb34c388fe17ea88d0a7fd11174bbf8ae8f28a4c8ce886f1bf9a5cf0ebc36b8",
+            "size": 120364
+        },
+        "Terralith_1.21.1_v2.6.2_Neoforge.jar": {
+            "hash": "d38bd304897731b42f6c013cdc07e082e74411e80c74aabcee385251beb3b546",
+            "size": 2814865
+        },
+        "ToolSwap-1.21-6.0.3.jar": {
+            "hash": "8447a1054f8495d1afcbd155c77ddf066fd21a1f1b9997a3d4977757301fbf19",
+            "size": 23078
+        },
+        "towntalk-1.2.0.jar": {
+            "hash": "98139f54cc0f6f4be6d7fa8927cd170df8b14545ae04643436dbd48517589eb4",
+            "size": 52301863
+        },
+        "tracks_plus-1.0.5.jar": {
+            "hash": "b2a8cb466cfce2cbf0078e713ae0500c332aed95b4e1819d17e3539282d8515b",
+            "size": 610174
+        },
+        "TradingPost-v21.1.0-1.21.1-NeoForge.jar": {
+            "hash": "93ec792c8a7564cfbc3d7252abb3b9e9cb066ab20f78a00e66cc8c88c2920acc",
+            "size": 122860
+        },
+        "trading_floor-3.0.16.jar": {
+            "hash": "f0aacddb1f8f191f13b79c603e52bd49a6d1cb918078d8a3bdcb2621c88b8d40",
+            "size": 214343
+        },
+        "traintracker-1.0.0.jar": {
+            "hash": "2d2734049aafbcb169f03d7c5c5924ac7df56080e73de66f190dc42bc184a7f6",
+            "size": 18216
+        },
+        "trainutilities-neoforge-3.0.3.jar": {
+            "hash": "bd8920949d5d92b17d886417726ae87f99bc9f725e3a17dae4d36eae00c89591",
+            "size": 4414638
+        },
+        "TreeChop-1.21.1-neoforge-0.19.3.jar": {
+            "hash": "2a5ec9cca187b4a031e9dd7e5eec8d0872f7d2bc355d88bda633021fa7eb71b0",
+            "size": 517750
+        },
+        "twilightforest-1.21.1-4.7.3196-universal.jar": {
+            "hash": "371b5eace851f487eeb9138d9547253e048bc8c0fad7e6ce5708d26ba8d0bcb5",
+            "size": 26100387
+        },
+        "txnilib-neoforge-1.0.24-1.21.1.jar": {
+            "hash": "411e811a6a53a63c2716dbf71cd1167e3a98d000b884458759d6192720be3e18",
+            "size": 6276522
+        },
+        "uranus-2.4.1-1.21.1-neoforge.jar": {
+            "hash": "2156a9b353bccfb1f0bf703561a74146ea8803323c48e9b8aef5fab8d58e1d1e",
+            "size": 847732
+        },
+        "villagesandpillages-neoforge-mc1.21.1-1.0.3.jar": {
+            "hash": "c87f37893eaa173dea7d80193da547dd3c282a0c6471265206bc2e669fdad2f6",
+            "size": 241257
+        },
+        "vista-advanced-player-1.21.1-1.0.1.jar": {
+            "hash": "f1bb5c96f6b17caaf78089114b38802093cadc1edd64cc350f76b93499660a17",
+            "size": 89338
+        },
+        "vista-craftable-cassettes-1.21.1neoforge.jar": {
+            "hash": "9fc466569aa9e2492e0c18275578c47230cf8d67e969361f250f08c3b364ac40",
+            "size": 18300
+        },
+        "vista-neoforge-1.21.1-5.2.1.jar": {
+            "hash": "8fe2a23d35fa74bab9aafb5a12c145ecdb8912cac688714033fdd8ade915403c",
+            "size": 5720835
+        },
+        "vistaallthetapes - 1.2.0 - neoforge - 1.21.1.jar": {
+            "hash": "581ded201f19ffef74c0e7b554fff3ae59ca0f6fef957ac89a5eba6955ffd9d0",
+            "size": 6080891
+        },
+        "vistaquality-1.2.jar": {
+            "hash": "2d6b27ae9924f0d5103852a76ba7bcce3b824029706330f3de607114550259ff",
+            "size": 5560
+        },
+        "vista_recipes-neoforge-1.21.1-3.1.jar": {
+            "hash": "604fe9f68a4c60fff7504b479843c4b7cd7b233fab4a96791fe31bb244bfbe53",
+            "size": 3241849
+        },
+        "VisualWorkbench-v21.1.1-1.21.1-NeoForge.jar": {
+            "hash": "a5bb002229e30a44237282371cff48baf6e889bc69b5753e70323e1d41c0616d",
+            "size": 81945
+        },
+        "voicechat-neoforge-1.21.1-2.6.21.jar": {
+            "hash": "901c4917960ce975cecc9a39c15d32c22beabc23ed3c36f0ce75df5a6cdd9366",
+            "size": 4913870
+        },
+        "waystones-neoforge-1.21.1-21.1.37.jar": {
+            "hash": "f7864120e9474519140beb6f136314d0a3d9a5e8ab45b5951359e22049d0a14b",
+            "size": 1201931
+        },
+        "waystonessable-1.0.5.jar": {
+            "hash": "93797797501f6be82bad7e0bf2d2bb02c111b75a7fcdb9e4f1504cab82b7cbf5",
+            "size": 90607
+        },
+        "xaerominimap-neoforge-1.21.1-26.4.2.jar": {
+            "hash": "b722bcf794288f0ed51165cd1f057fc4505e20abbc723b2e17e900426e443603",
+            "size": 2185409
+        },
+        "xaerotrainmap-1.0.0.jar": {
+            "hash": "a815738ab6533e7b7c56311cca8c64c788ffb81ec853c505ffe22127c29c63ee",
+            "size": 7646
+        },
+        "xaeroworldmap-neoforge-1.21.1-1.44.2.jar": {
+            "hash": "2c4089c2f9132b85749a18920d6e2098744f61fe98854fcff2e3768f2d7269fa",
+            "size": 1418918
+        },
+        "yeetusexperimentus-neoforge-87.0.0.jar": {
+            "hash": "9117db8b5905abf18f64fdf8f8d8ca5a91c23abd0a7fa2c9986c21aa17d74e75",
+            "size": 570057
+        },
+        "yet_another_config_lib_v3-3.7.1+1.21.1-neoforge.jar": {
+            "hash": "673fecbffad26bb6d025fb5f60560cf6340e542bdf091d8d66074490515292f3",
+            "size": 1111051
+        },
+        "YungsApi-1.21.1-NeoForge-5.1.6.jar": {
+            "hash": "08e1d21690d3213a4c62de6b6cf79f3527afb2e72e0cad0e1848d46eb8f682ca",
+            "size": 388678
+        },
+        "zombiehorsespawn-1.21.1-5.2.jar": {
+            "hash": "630a01c53a945a9a293b8f4bedee3b4ad543db2ed32ed2a54abe18984d6e3ba0",
+            "size": 44877
+        },
+        "[1.21.1] SecurityCraft v1.10.jar": {
+            "hash": "ed98e1ad30360ec36d58962ce9d3891e2e6c1a3c68ed07f9545040b9ced85ede",
+            "size": 4809883
+        }
+    }
+}
